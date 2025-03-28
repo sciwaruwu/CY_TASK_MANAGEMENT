@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+body {
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", serif;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+/*src\component\Layout.jsx*/
+.cy-fml {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.cy-fcl {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+/*src\component\Font.jsx*/
+.cy-text {
+    font-family: "Nunito", serif;
+    font-size: 16px;
+}
+
+.cy-page-title {
+    font-family: "Nunito", serif;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.cy-title {
+    font-family: "Nunito", serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cy-subtitle {
+    font-family: "Nunito", serif;
+    font-size: 14px;
+}
+
+/*src\view\Navigation\Navbar.jsx*/
+.cy-nvg-bar {
+    background-color: transparent;
+}
+
+.cy-nvg-bar:hover {
+    background-color: rgb(41, 40, 40);
+    cursor: pointer;
+}
+
+.cy-nvg-bar-selected {
+    background-color: rgb(41, 40, 40);
+}
+
+/*src\component\Select.jsx*/
+.cy-multiple-form-select-component .MuiInputBase-root{
+    font-family: "Nunito", serif !important;
+}
+
+.cy-multiple-form-select-component .MuiFormLabel-root{
+    font-family: "Nunito", serif !important;
+}
+
+.cy-multiple-form-select-component .MuiOutlinedInput-notchedOutline {
+    border-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+.cy-multiple-form-select-component .MuiInputBase-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+.cy-multiple-form-select-component .MuiFormLabel-root.Mui-focused{
+    color: #00518B !important;
+}
+
+.cy-multiple-form-select-component .MuiInputBase-root.Mui-focused .MuiOutlinedInput-notchedOutline{
+    border-color: #00518B !important;
+}
+/*src\component\Search.jsx*/
+.cy-search-component .MuiInputBase-root{
+    font-family: "Nunito", serif !important;
+}
+
+.cy-search-component .MuiFormLabel-root{
+    font-family: "Nunito", serif !important;
+}
+
+.cy-search-component .MuiOutlinedInput-notchedOutline {
+    border-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+.cy-search-component .MuiInputBase-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+.cy-search-component .MuiFormLabel-root.Mui-focused{
+    color: #00518B !important;
+}
+
+.cy-search-component .MuiInputBase-root.Mui-focused .MuiOutlinedInput-notchedOutline{
+    border-color: #00518B !important;
+}
+
+.cy-search-button-component {
+    background-color: #00518B !important;    
+    font-family: "Nunito", serif !important;
+    font-size: 16px !important;
+    height: 40px;
+}
+
+.cy-add-button-component {
+    background-color: #00518B !important;
+    font-family: "Nunito", serif !important;
+    font-size: 16px !important;
+    height: 40px;
+}
